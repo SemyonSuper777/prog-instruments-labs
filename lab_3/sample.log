@@ -1,0 +1,4 @@
+2026-12-01T10:20:30Z INFO client=192.168.1.15 method=GET path=/items status=200 duration_ms=13 request_id=123e4567-e89b-12d3-a456-426614174000
+2026-12-01T10:21:30Z WARN client=10.2.3.4 method=POST path=/orders status=400 duration_ms=65 request_id=123e4567-e89b-12d3-a456-426614174001
+2026-12-01T10:22:30Z ERROR client=999.2.3.4 method=GET path=/broken status=500 duration_ms=50 request_id=123e4567-e89b-12d3-a456-426614174002
+invalid line

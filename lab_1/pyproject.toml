@@ -1,0 +1,17 @@
+[tool.ruff]
+target-version = "py313"
+line-length = 88
+include = ["*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pyright]
+include = ["quality_demo.py", "tests"]
+pythonVersion = "3.13"
+typeCheckingMode = "basic"
+reportMissingImports = "warning"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
